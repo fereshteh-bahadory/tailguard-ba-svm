@@ -1,0 +1,8 @@
+method,balanced_accuracy,balanced_accuracy_sd,sensitivity,sensitivity_sd,specificity,specificity_sd,mcc,mcc_sd,roc_auc,roc_auc_sd,selected_features,selected_features_sd
+All-feature SVM,96.81,0.5,94.39,0.6,99.23,0.4,0.946,0.01,99.54,0.05,30.0,0.0
+MI-SVM,96.6,0.27,94.34,0.45,98.85,0.28,0.94,0.005,99.53,0.05,26.0,0.9
+TailGuard+Restart,96.22,0.13,94.07,0.3,98.37,0.41,0.931,0.004,99.3,0.13,11.97,0.96
+L1 logistic,96.08,0.18,92.97,0.28,99.18,0.22,0.934,0.004,99.4,0.05,11.23,1.03
+MeanRisk-BA-SVM,96.06,0.12,93.29,0.52,98.83,0.39,0.931,0.002,99.28,0.09,12.48,0.9
+TailGuard-BA-SVM,95.95,0.54,93.33,0.76,98.58,0.4,0.928,0.01,99.18,0.17,11.83,0.71
+Random forest,95.24,0.15,93.28,0.2,97.2,0.28,0.909,0.003,99.03,0.09,30.0,0.0

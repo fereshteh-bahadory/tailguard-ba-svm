@@ -1,0 +1,32 @@
+Balanced accuracy (%)
+                    orig     s1     s2     s3    avg  sd_seeds
+method                                                        
+All-feature SVM    96.12  96.75  97.18  97.18  96.81      0.50
+MI-SVM             96.41  96.41  96.60  96.98  96.60      0.27
+TailGuard+Restart  96.18  96.05  96.33  96.31  96.22      0.13
+L1 logistic        96.27  95.83  96.06  96.15  96.08      0.19
+MeanRisk-BA-SVM    96.04  95.93  96.05  96.22  96.06      0.12
+TailGuard-BA-SVM   95.51  96.39  96.44  95.45  95.95      0.54
+Random forest      95.28  95.03  95.27  95.38  95.24      0.15
+
+Sensitivity (%)
+                    orig     s1     s2     s3    avg  sd_seeds
+method                                                        
+All-feature SVM    93.56  94.34  94.83  94.82  94.39      0.60
+MI-SVM             94.33  94.03  94.03  94.98  94.34      0.45
+TailGuard+Restart  94.50  93.88  93.87  94.03  94.07      0.30
+TailGuard-BA-SVM   92.62  93.72  94.19  92.77  93.32      0.75
+MeanRisk-BA-SVM    92.93  93.25  92.94  94.04  93.29      0.52
+Random forest      93.07  93.24  93.24  93.55  93.28      0.20
+L1 logistic        93.38  92.79  92.77  92.95  92.97      0.28
+
+Selected features
+                    orig     s1     s2     s3    avg  sd_seeds
+method                                                        
+All-feature SVM    30.00  30.00  30.00  30.00  30.00      0.00
+Random forest      30.00  30.00  30.00  30.00  30.00      0.00
+MI-SVM             24.67  26.33  26.33  26.67  26.00      0.90
+MeanRisk-BA-SVM    12.80  12.33  11.33  13.47  12.48      0.90
+TailGuard+Restart  10.73  11.73  12.47  12.93  11.96      0.96
+TailGuard-BA-SVM   11.60  12.87  11.27  11.60  11.84      0.71
+L1 logistic        11.80  11.20   9.80  12.13  11.23      1.03

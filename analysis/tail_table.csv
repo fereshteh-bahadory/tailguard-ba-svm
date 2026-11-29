@@ -1,0 +1,8 @@
+method,sens_mean,sens_min,sens_p10,sens_worst3_mean,folds_sens_below_90,loss_mean,loss_max,loss_worst3_mean
+TailGuard+Restart,94.5,83.72,91.43,89.02,1,0.0449,0.1224,0.0825
+Random forest,93.07,85.71,90.56,88.96,1,0.056,0.1083,0.0856
+All-feature SVM,93.56,86.05,89.21,88.3,2,0.049,0.0977,0.0833
+MI-SVM,94.33,86.05,89.05,88.21,2,0.0442,0.0977,0.0854
+L1 logistic,93.38,86.05,89.05,88.21,2,0.0489,0.1019,0.084
+MeanRisk-BA-SVM,92.93,83.72,89.05,87.43,2,0.052,0.1182,0.0922
+TailGuard-BA-SVM,92.62,81.4,89.05,86.66,2,0.0564,0.1345,0.0976
