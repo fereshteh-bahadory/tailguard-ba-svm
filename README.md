@@ -4,7 +4,7 @@
 
 Reproducible Python research implementation of the manuscript:
 
-> Seyedehbahareh Hejazi and A. Kavousi-Fard, *TailGuard–BA–SVM: Tail-Risk-Aware Sparse Feature Selection for Robust Breast Cancer Diagnosis from Cytological Features* (manuscript supplied by the author).
+> Tail-risk objectives for sparse breast cytology classification:a reproducible nested-validation study.
 
 **Research-only software — NOT for clinical decision-making or medical diagnosis.** The Wisconsin Diagnostic Breast Cancer (WDBC) dataset contains numerical descriptors of digitized fine-needle-aspirate (FNA) cytology. **It does not contain mammography images.** This package does not download, interpret, or retain patient-identifiable images or records.
 
